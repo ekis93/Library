@@ -1,7 +1,7 @@
 # Library
 A library Web API
 
-##Diagram
+## Diagram
 ```mermaid
 erDiagram
     Book ||--|{ BookAuthor : ""
