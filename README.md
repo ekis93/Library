@@ -3,6 +3,12 @@ A library Web API
 
 ## Diagram
 ```mermaid
+---
+config:
+    er:
+        rankSpacing: 150
+        nodeSpacing: 100
+---
 erDiagram
     Book ||--|{ BookAuthor : ""
     Author ||--|{ BookAuthor : ""
